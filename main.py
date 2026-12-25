@@ -5,14 +5,14 @@ Writes the judged text to $MAKEFUN_OUTPUT_DIR/entry.txt, default /output.
 
 import os
 
-ENTRY = """Santal 33-Inspired EDP (10.00 g concentrate)
-Top: bergamot FCF 0.50 g, cardamom EO 0.35 g, violet leaf absolute 10% in DPG 0.25 g.
-Heart: alpha-isomethyl ionone 0.85 g, iris butter 10% in DPG 0.45 g, cypriol EO 0.35 g (papyrus).
-Base: Australian sandalwood EO 2.60 g, Sandalore 0.75 g, Ebanol 0.45 g, Atlas cedarwood 1.05 g, Iso E Super 1.15 g, Ambroxan 0.55 g, Suederal LT (leather) 0.30 g, Galaxolide 50% 0.40 g.
-Dilution: 20% EDP - stir into 40.00 g perfumer's alcohol.
-Method: weigh base, heart, top into amber glass (0.01 g scale); swirl, rest sealed 48 h, add alcohol, macerate cool/dark 3-4 weeks (shake daily week one), chill 24 h, coffee-filter, bottle.
-Balance: sandalwood/Sandalore/Ebanol = creamy core; cedar, cypriol, leather keep it dry; cardamom/violet/iris lift it; Iso E Super/Ambroxan add skin-like radiance.
-Safety: never wear concentrate undiluted. Patch-test inner elbow, wait 24-48 h, stop if irritated. Avoid eyes/broken skin, flame; check IFRA limits before scaling.
+ENTRY = """Kitchen Santal EDP: 10.00g concentrate, 50.00g total
+Top 1.20g: cardamom EO 0.45, bergamot FCF 0.45, violet leaf 10% in DPG 0.30.
+Heart 1.80g: alpha-isomethyl ionone 0.90, iris butter 10% in DPG 0.50, cypriol (papyrus) 0.40.
+Base 7.00g: sandalwood EO 2.80, Iso E Super 1.20, Atlas cedarwood 0.90, Sandalore 0.60, Ambroxan 0.50, Galaxolide 50% 0.40, Ebanol 0.30, Suederal LT (leather) 0.30.
+1.20+1.80+7.00=10.00g; +40.00g perfumer's alcohol = 20% EDP.
+Method: 0.01g scale; weigh base, heart, top into amber glass, add alcohol, swirl till Ambroxan dissolves. Seal; macerate cool/dark 4 weeks, shake daily week 1. Chill 24h, filter, rest 1 week, bottle.
+Balance: sandalwood/Sandalore/Ebanol (3.70g) creamy core; cedar/cypriol/leather dry-smoky; cardamom/violet/iris lift. Too sharp week 2? Next batch cedar -0.20g, sandalwood +0.20g, never by drops.
+Safety: patch-test EDP, never concentrate, inner elbow 48h; stop if red/itchy. Check IFRA limits before scaling; keep from eyes, broken skin, flame.
 """
 
 
